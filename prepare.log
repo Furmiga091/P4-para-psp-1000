@@ -1,0 +1,322 @@
+Checking the game edition…
+Checking the complete ISO (this also makes resuming safe)…
+Downloading the PSP compiler (about 100 MB) (once)...
+Traceback (most recent call last):
+  File "psp_build.py", line 547, in _build_eboot
+  File "psp_build.py", line 301, in find_pspdev
+ValueError: Windows PSPDEV toolchain not found. Extract the complete utility archive, including toolchain/pspdev. For developer builds, pass --pspdev with the PSPDEV root containing bin/ and psp/. You need PSP GCC 15.2 and PSPSDK, not a PS2 compiler.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "psp_build.py", line 393, in download_tool
+  File "psp_build.py", line 362, in fetch
+  File "shutil.py", line 256, in copyfileobj
+  File "http\client.py", line 484, in read
+  File "socket.py", line 729, in readinto
+  File "ssl.py", line 1304, in recv_into
+  File "ssl.py", line 1138, in read
+ConnectionResetError: [WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "psp_prepare.py", line 458, in worker
+  File "psp_prepare.py", line 258, in prepare
+  File "psp_build.py", line 533, in build_eboot
+  File "psp_build.py", line 551, in _build_eboot
+  File "psp_build.py", line 427, in download_toolchain
+  File "psp_build.py", line 398, in download_tool
+RuntimeError: Unable to download the PSP compiler (about 100 MB): [WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto
+Retry with Internet access, or download https://github.com/dreikk91/persona4-psp/releases/download/toolchain-gcc15.2/pspdev-windows-x64-gcc15.2.zip yourself and pass --pspdev with its extracted pspdev folder.
+Checking the game edition…
+Checking the complete ISO (this also makes resuming safe)…
+Downloading the PSP compiler (about 100 MB) (once)...
+Extracting the PSP compiler (about 100 MB)...
+Checking compiler and PSP libraries...
+Downloading the pinned Persona 4 decompilation sources...
+Longest build path: 156 characters (limit 250).
+Local build cache: C:\Users\RSTI\AppData\Local\Persona4PSP\builds\f4deb05c11528744
+Building: psp_census.py --compile
+repair pass: 82 files
+repair pass: 28 files
+repair pass: 12 files
+repair pass: 7 files
+repair pass: 2 files
+repair pass: 2 files
+repair pass: 2 files
+repair pass: 2 files
+repair pass: 2 files
+repair pass: 2 files
+repair pass: 2 files
+repair pass: 1 files
+repair pass: 0 files
+FIRST: 0/773 files fail, 0 errors
+RW: 0/97 files fail, 0 errors
+CRI: 0/498 files fail, 0 errors
+SCE: 0/21 files fail, 0 errors
+MIDDLEWARE: 0/27 files fail, 0 errors
+
+top kinds:
+
+worst files:
+Building: psp_ptr_proof.py 
+struct fields next to noise: 638f98>638f50
+VU microcode 921 KB: 52da14-5597c0 64fe8c-707e48 70850c-70af38
+proven func/string words 4956, rebase table 5857
+test                           aligned         suspect           noise
+code_formed               130/1003  13%      0/55     0%      2/643    0%
+next_to_proven             66/1003   7%      3/55     5%      4/643    1%
+target_holds_proven       114/1003  11%      4/55     7%      0/643    0%
+target_is_table           376/1003  37%      3/55     5%      0/643    0%
+target_named               30/1003   3%      0/55     0%      0/643    0%
+stepped                   666/1003  66%      5/55     9%      0/643    0%
+dereferenced                2/1003   0%      1/55     2%      0/643    0%
+any test                  857/1003  85%     10/55    18%      6/643    1%
+unexplained aligned: 146
+Building: psp_link.py 
+stubs reached only by address, check they are functions: 15 (build/psp/stubs_as_data.txt)
+reassembled 939 functions (387 KB), refused 476, aliases 51, jump table words 168
+text	   data	    bss	    dec	    hex	filename
+4157860	   7712	5945632	10111204	 9a48e4	C:\Users\RSTI\AppData\Local\Persona4PSP\builds\f4deb05c11528744\work\build\psp\p4.elf
+data symbols 4408, stubs 501, program end 0x91a8a00
+function pointers with no native target: 0
+{
+  "proof_entries_checked": 5857,
+  "switch_entries_checked": 168,
+  "image_words_scanned": 580128,
+  "linked_executable_bytes_scanned": 4051412,
+  "proof_errors": [],
+  "ps2_hardware_accesses": 40,
+  "remaining_counts": {
+    "code": 7048,
+    "microcode": 495,
+    "data": 701,
+    "bss": 170
+  },
+  "limits": [
+    "Numeric candidates are not confirmed pointers.",
+    "Straight-line code tracking does not prove all computed or indirect addresses.",
+    "Files loaded from disc and runtime-generated pointers require gameplay checks.",
+    "PS2 MMIO accesses need PSP implementations; they are not repaired by rebasing."
+  ]
+}
+Code candidates: {'formed_constant': 175, 'ps2_hardware_memory': 40} linked data candidates: 364
+C:\Users\RSTI\AppData\Local\Persona4PSP\builds\f4deb05c11528744\work\build\psp_dist\PSP\GAME\P4
+Building: psp_strips.py --iso C:\Users\RSTI\Downloads\Shin Megami Tensei - Persona 4 (USA).iso --static
+500 files, 998 geometries, 16675 batches, 14 s
+1000 files, 2342 geometries, 45460 batches, 27 s
+1500 files, 2470 geometries, 45460 batches, 28 s
+2000 files, 2470 geometries, 45460 batches, 28 s
+2500 files, 2470 geometries, 45460 batches, 28 s
+3000 files, 2518 geometries, 45460 batches, 29 s
+3500 files, 2621 geometries, 45463 batches, 29 s
+4000 files, 2696 geometries, 45463 batches, 29 s
+4500 files, 2729 geometries, 45466 batches, 29 s
+5000 files, 2748 geometries, 45466 batches, 29 s
+5500 files, 2800 geometries, 45466 batches, 29 s
+6000 files, 2800 geometries, 45466 batches, 29 s
+6500 files, 10299 geometries, 45491 batches, 50 s
+7000 files, 10374 geometries, 45672 batches, 51 s
+7500 files, 10737 geometries, 54961 batches, 60 s
+8000 files, 11037 geometries, 59553 batches, 68 s
+8500 files, 11790 geometries, 67805 batches, 75 s
+9000 files, 12071 geometries, 70557 batches, 80 s
+71537 batches to strip, 81 s
+batch triangles: 3771223
+batches: 71537
+batches left as lists: 2266
+batches seen before: 71257
+files: 9192
+game indices: 3829294
+geometries: 28033
+joined indices: 6837847
+meshes: 7683
+meshes cut two ways: 2631
+separate indices: 5763458
+skinned: 1547
+static game indices: 2734439
+static joined: 2730161
+static separate: 2214161
+static strips: 307766
+static triangles: 1371302
+strips: 520595
+triangles: 1895407
+unique geometries: 12124
+indices a triangle over 71537 batches: joined 1.813, one PRIM a strip 1.528 (7.3 strips a batch); the game's own strips 2.020
+static meshes: 1371302 triangles, the game's strips 1.994 indices a triangle, joined 1.991, one PRIM a strip 1.615
+C:\Users\RSTI\AppData\Local\Persona4PSP\builds\f4deb05c11528744\work\build\psp_dist\PSP\GAME\P4\p4strips.bin: 70002 batches, 13721520 bytes, 0 key clashes left out
+191 s
+Building: psp_clut.py --iso C:\Users\RSTI\Downloads\Shin Megami Tensei - Persona 4 (USA).iso
+C:\Users\RSTI\AppData\Local\Persona4PSP\builds\f4deb05c11528744\work\build\psp_dist\PSP\GAME\P4\p4clut.bin: 34 textures, 624448 bytes
+Building: psp_sprites.py --iso C:\Users\RSTI\Downloads\Shin Megami Tensei - Persona 4 (USA).iso
+1218 images to prescale (5 s)
+  100/1218 (110 s)
+  200/1218 (219 s)
+  300/1218 (319 s)
+  400/1218 (432 s)
+  500/1218 (550 s)
+  600/1218 (647 s)
+  700/1218 (744 s)
+  800/1218 (893 s)
+  900/1218 (1141 s)
+  1000/1218 (1316 s)
+  1100/1218 (1418 s)
+  1200/1218 (1573 s)
+C:\Users\RSTI\AppData\Local\Persona4PSP\builds\f4deb05c11528744\work\build\psp_dist\PSP\GAME\P4\p4sprite.bin: 1218 images, 78049216 bytes, 1598 s
+Building: psp_static_pack.py --iso C:\Users\RSTI\Downloads\Shin Megami Tensei - Persona 4 (USA).iso
+107 entries, 0.3s
+201 entries, 0.5s
+306 entries, 0.7s
+401 entries, 1.3s
+505 entries, 4.0s
+603 entries, 4.5s
+719 entries, 4.7s
+801 entries, 5.4s
+907 entries, 6.3s
+1007 entries, 7.4s
+1107 entries, 8.8s
+1201 entries, 9.4s
+1300 entries, 10.9s
+1412 entries, 12.2s
+1500 entries, 12.7s
+1606 entries, 13.1s
+1702 entries, 13.6s
+1812 entries, 13.9s
+1906 entries, 14.5s
+2002 entries, 14.9s
+2106 entries, 15.2s
+2202 entries, 15.6s
+2304 entries, 15.8s
+2408 entries, 16.2s
+2504 entries, 16.5s
+2614 entries, 16.7s
+2700 entries, 17.0s
+2806 entries, 17.4s
+2906 entries, 17.7s
+3006 entries, 18.3s
+3100 entries, 18.5s
+3216 entries, 19.3s
+3310 entries, 19.8s
+3410 entries, 20.2s
+3510 entries, 20.8s
+3704 entries, 21.5s
+3809 entries, 22.8s
+3911 entries, 23.4s
+4005 entries, 23.8s
+4109 entries, 24.3s
+4201 entries, 25.1s
+4309 entries, 25.8s
+4421 entries, 26.4s
+4509 entries, 27.3s
+4603 entries, 27.9s
+4831 entries, 30.1s
+4979 entries, 32.8s
+5065 entries, 34.2s
+5169 entries, 35.8s
+5205 entries, 36.5s
+5319 entries, 38.5s
+5419 entries, 41.2s
+5531 entries, 42.8s
+5815 entries, 44.8s
+6159 entries, 47.1s
+6403 entries, 49.0s
+6597 entries, 51.1s
+6647 entries, 51.7s
+6897 entries, 55.1s
+7201 entries, 57.1s
+7357 entries, 58.9s
+7621 entries, 61.0s
+7813 entries, 63.0s
+8023 entries, 65.1s
+8177 entries, 67.3s
+8229 entries, 68.0s
+8859 entries, 70.0s
+8999 entries, 71.4s
+9355 entries, 74.2s
+9473 entries, 75.4s
+9623 entries, 76.5s
+9809 entries, 79.5s
+9963 entries, 83.1s
+10219 entries, 84.9s
+10741 entries, 87.2s
+10891 entries, 88.4s
+10993 entries, 89.8s
+11157 entries, 91.1s
+11203 entries, 92.2s
+11455 entries, 94.5s
+11615 entries, 95.6s
+11869 entries, 97.1s
+11973 entries, 98.5s
+12095 entries, 100.0s
+12131 entries, 100.8s
+12265 entries, 103.5s
+12311 entries, 104.1s
+12451 entries, 108.1s
+12559 entries, 109.5s
+12639 entries, 111.1s
+12773 entries, 112.9s
+12913 entries, 115.8s
+13057 entries, 118.0s
+13251 entries, 121.1s
+13383 entries, 122.7s
+13627 entries, 123.4s
+13779 entries, 124.9s
+13803 entries, 125.3s
+14269 entries, 128.2s
+14309 entries, 129.8s
+14445 entries, 133.7s
+14515 entries, 134.1s
+14700 entries, 135.0s
+14812 entries, 136.1s
+14940 entries, 137.3s
+15072 entries, 138.8s
+15114 entries, 139.4s
+15340 entries, 141.5s
+15450 entries, 143.1s
+15536 entries, 144.3s
+15694 entries, 148.0s
+15852 entries, 150.5s
+15996 entries, 152.1s
+16126 entries, 153.0s
+16250 entries, 155.3s
+16416 entries, 157.7s
+16532 entries, 159.1s
+16654 entries, 161.3s
+16702 entries, 162.4s
+16812 entries, 164.1s
+16906 entries, 165.3s
+17004 entries, 166.2s
+17100 entries, 166.9s
+17200 entries, 169.5s
+17302 entries, 170.6s
+17402 entries, 171.3s
+17500 entries, 171.9s
+17608 entries, 173.6s
+17700 entries, 175.2s
+17800 entries, 176.7s
+17900 entries, 178.1s
+18004 entries, 179.3s
+18106 entries, 180.0s
+18224 entries, 181.0s
+18300 entries, 181.7s
+18410 entries, 182.7s
+18514 entries, 184.0s
+18600 entries, 185.2s
+18700 entries, 185.8s
+18806 entries, 186.5s
+C:\Users\RSTI\AppData\Local\Persona4PSP\builds\f4deb05c11528744\work\build\psp_dist\PSP\GAME\P4\p4static.bin: 18806 entries in 2793 file groups, 104450288 bytes, largest group 1184576, 213.0s
+Building: psp_icons.py --iso C:\Users\RSTI\Downloads\Shin Megami Tensei - Persona 4 (USA).iso
+ICON0.PNG and PIC1.PNG from DATA.CVM/TITLE/TITLE.BIN in C:\Users\RSTI\AppData\Local\Persona4PSP\builds\f4deb05c11528744\work\port\icons
+Building: psp_hw_debug.py --release --asset-packs C:\Users\RSTI\AppData\Local\Persona4PSP\builds\f4deb05c11528744\work\build\psp_dist\PSP\GAME\P4 --out C:\Users\RSTI\AppData\Local\Persona4PSP\builds\f4deb05c11528744\work\build\source_release
+Staging network objects in C:\Users\RSTI\AppData\Local\Temp\p3f-hwdbg-yqaorff0
+Staged 825 inputs; compiling diagnostic entry and renderer
+Validated 21 PSP import libraries
+function pointers with no native target: 0
+text	   data	    bss	    dec	    hex	filename
+4157732	   7712	5830824	9996268	 9887ec	C:\Users\RSTI\AppData\Local\Temp\p3f-hwdbg-yqaorff0\p4.elf
+Diagnostic output: C:\Users\RSTI\AppData\Local\Persona4PSP\builds\f4deb05c11528744\work\build\source_release
+Unverified build: launch files do not match a recorded reference. PSP testing is required.
+EBOOT.PBP and its matching data were built and verified.
+Installing the locally built launch files and resource packs (p4strips.bin, p4clut.bin, p4static.bin, p4sprite.bin)...
+Build ready: C:\Users\RSTI\Downloads\CP4_teste1000\P4. Game archives, audio and video come from a full preparation (an older installation keeps working ones).

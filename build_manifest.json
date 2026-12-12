@@ -1,0 +1,21 @@
+{
+  "iso_sha256": "300e47fd957e97ba5c4dbf26c29edb9af7b3d60827ceae7a2802e159d9ccf8fd",
+  "eboot_sha256": "64497aa342f3a9f4d3b20b58f5a19090d171b5100cbd85e525f1e42afe752ace",
+  "source_config_sha256": "8b397ec9e7fc2708d8e356d7259437fa2a463ab4aaee8667e5b267eb5c3dc367",
+  "build": 829,
+  "files": {
+    "EBOOT.PBP": "64497aa342f3a9f4d3b20b58f5a19090d171b5100cbd85e525f1e42afe752ace",
+    "p4data.bin": "7e8df40f11fb105004e1310f15c48e06d137cc5a1bc85f04f88d533e22ba1781",
+    "p4str.bin": "4bc65004bf091811ee679342eed10efe1dea01ef0fd02c0e189da45adf6e7ee4",
+    "p4strips.bin": "631374991fa230abbb9b914c40a89afb9eca667230f3e1de857067a36cca6075",
+    "p4clut.bin": "424480fe03a146ee0f44fcb14ddf44287b929931764e536dc07631a608957746",
+    "p4static.bin": "22d92ccd85b7a2eac6914d88a827a3152094e8f05b5ee4b0abcfc4c28af20bd7",
+    "p4sprite.bin": "5cc91805b0571ca34027a23230c210a87756c1a1414038467a6576d7fb2caeb3"
+  },
+  "verification": {
+    "status": "unverified",
+    "profile": null,
+    "message": "Unverified build: launch files do not match a recorded reference. PSP testing is required.",
+    "toolchain_matches_recommended": true
+  }
+}
